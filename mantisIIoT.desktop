@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=MantisIIoT
+Comment=Mantis IIoT Frontend
+Exec=/etc/mantisGateway/MantisIIoT
+Icon=/etc/mantisGateway/favicon512.png
+Terminal=false
+Type=Application
+Categories=Utility;  # Customize categories as needed

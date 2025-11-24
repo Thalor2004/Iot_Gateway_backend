@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+.device{
+    color: white;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    padding: 3px 10px;
+    box-sizing: border-box;
+    background-color: #F36F41;
+    border-radius: 4px;
+    cursor: pointer;
+    overflow: visible;
+}
+.selected{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    overflow: visible; 
+    flex-grow: 1; 
+    z-index: 10;
+}
+
+.expand{
+    max-height: 40vh;
+    overflow-y: auto;
+}
+

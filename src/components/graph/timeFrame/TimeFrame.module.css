@@ -1,0 +1,80 @@
+.container{
+    padding:10px 10px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+.row1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.clock1{
+    color: white;
+    font-size: 30px;
+}
+.clock2{
+    color: white;
+    font-size: 23px;
+}
+.select{
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* background-color: yellow; */
+}
+.eachTime{
+    color: white;
+    padding: 7px;
+    background-color: #0A090A;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.1s ease;
+    font-size: 18px;
+    cursor: pointer;
+}
+.eachTime:active{
+    transform: scale(0.95);  
+    font-size: 18px;
+}
+
+.custom{
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.datePicker {
+    width: 100%;
+    height: 30px;
+    background-color: #0A090A;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.datePicker input {
+    border: none;
+    border-color: #0f3c63;
+    outline: none; 
+    background-color: #0f3c63;
+    color: white;
+}
+
+.datePicker:focus {
+    border: none; 
+    outline: none; 
+
+}

@@ -1,0 +1,161 @@
+.dataContainer {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    padding-top: 2.5vh; /* Adjust the top padding as needed */
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.span{
+    position: absolute;
+    z-index: 10;
+}
+
+.tableWrapper {
+    width: 90vw;
+    height: 60vh;
+    max-width: 1200px;
+    justify-self: center;
+    justify-content: center;
+    background-color: #0D0C0E;
+    border-radius: 22px;
+    padding: 0 20px 20px 20px;
+    /* box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15); */
+    margin: 0 auto;
+}
+
+.scrollableContainer {
+    overflow-y: auto; /* Enable vertical scrolling */
+    overflow-x: auto; /* Enable horizontal scrolling */
+    max-height: 60vh; /* Limit height for vertical scrolling */
+    width: 100%;
+    /* scrollbar-width: thin; Thin scrollbar for Firefox */
+    /* scrollbar-color: rgb(68, 74, 82) rgb(142, 162, 190);  */
+}
+
+.scrollableContainer::-webkit-scrollbar {
+    width: 6px; 
+    height: 6px;
+}
+
+.scrollableContainer::-webkit-scrollbar-thumb {
+    background-color: #8C8C8C; /* Black thumb */
+    border-radius: 3px; /* Rounded edges for the thumb */
+    width: 6px !important;
+    height: 40px;
+}
+
+.scrollableContainer::-webkit-scrollbar-track {
+    background-color: #666666; /* Keep the track transparent */
+    border-radius: 3px; /* Keep the rounded edges for the track */
+    width: 2px; /* Set a very thin width for the track */
+    height: 2px; /* Set a very thin height for the horizontal track */
+}
+
+.table {
+    width: 100%;
+    background-color: #0D0C0E;
+    color: white;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 10px;
+    min-width: 600px;
+}
+
+.table thead th {
+    position: sticky;
+    top: 0;
+    background-color: #0D0C0E;
+    color: white;
+    height: 7vh;
+    font-weight: bold;
+}
+
+.table tbody tr {
+    height: 10vh;
+}
+
+.table td, .table th {
+    padding: 10px;
+    border-bottom: 1px solid #666666;
+}
+
+.table th{
+    border-bottom: 1px solid #D5D5D5;
+}
+
+
+.row:hover {
+    background-color: #2A2A2A !important; /* Darker color on hover */
+    cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+
+/* No data message */
+.noData {
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    background-color: #0D0C0E;
+    padding: 20px;
+    border-radius: 8px;
+    height: 50px;
+    width: 600px;
+    margin: 0 auto;
+}
+
+/* @media (max-width: 1080px){
+    .tableWrapper{
+        margin-left: 2vh;
+    }
+
+    .noData{
+        margin: 0 auto;
+    }
+} */
+
+@media (max-width: 900px){
+    .tableWrapper{
+        margin: 0 auto;
+    }
+
+    .noData{
+        margin: 0 auto;
+    }
+}
+
+/* For tablet devices */
+@media (max-width: 768px) {
+
+
+    .tableWrapper {
+        /* width: 100%; */
+        /* margin-left: 15vh;
+        margin-right: 15vh; */
+        margin: 0 auto;
+    }
+
+    .noData{
+        margin: 0 auto;
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 480px) {
+
+    .tableWrapper {
+        /* width: 100%; */
+        margin: 0 auto;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+
+    .noData{
+        margin: 0 auto;
+    }
+}

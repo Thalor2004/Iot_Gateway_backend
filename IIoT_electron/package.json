@@ -1,0 +1,33 @@
+{
+  "name": "MantisIIoT",
+  "version": "2.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": {
+    "name": "Mantiswave",
+    "email": "contact@mantiswave.in"
+  },
+  "license": "ISC",
+  "description": "Mantiswave Gateway",
+  "homepage": "https://www.mantiswave.in",
+  "build": {
+    "appId": "com.Gateway.app",
+    "productName": "MantisIIoT",
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "maintainer": "Mantiswave <satish@mantiswave.in>",
+      "icon": "/etc/mantisGateway/favicon512.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^23.6.0"
+  }
+}
